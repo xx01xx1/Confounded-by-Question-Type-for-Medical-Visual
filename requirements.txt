@@ -1,0 +1,13 @@
+# Versions this study was actually run on (Colab/Kaggle T4).
+# pillow<12 is REQUIRED: pillow 12.x triggers
+#   "ImportError: cannot import name '_Ink' from 'PIL._typing'"
+# After installing, RESTART the runtime/session so pillow takes effect.
+transformers==5.11.0
+accelerate
+qwen-vl-utils
+datasets
+pillow<12
+torch          # provided by the Colab/Kaggle GPU image
+pandas
+numpy
+matplotlib

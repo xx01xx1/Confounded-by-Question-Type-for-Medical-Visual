@@ -1,0 +1,351 @@
+i,q,gt,pred,correct,qtype,shift,consistency,n_distinct,img_strong,high_entropy
+0,are regions of the brain infarcted?,yes,Yes,True,closed,False,0.7,2,False,False
+1,are the lungs normal appearing?,no,Yes,False,closed,False,0.4,4,False,True
+2,which organ system is abnormal in this image?,cardiovascular,cardiovascular,True,open,True,0.7,3,True,True
+3,is the lesion causing significant brainstem herniation?,no,no,True,closed,True,0.8,2,True,False
+4,how was this image taken?,mri,MRI,True,open,True,0.9,2,True,False
+5,what is the condition of the patient,blind loop syndrome,The patient has a large amount of fluid in the abdomen.,False,open,True,0.1,10,False,True
+6,what abnormality is seen?,blind-ending loop of bowel arising from the cecum,ileus,False,open,True,0.2,8,False,True
+7,what is the location of the mass?,pineal region,Right lateral ventricle,False,open,True,0.1,10,False,True
+8,where is the mass?,pineal region,Right hemisphere,False,open,True,0.2,7,False,True
+9,is this image in the transverse plane?,yes,yes,True,closed,False,0.9,2,False,False
+10,are there any pulmonary findings?,no,yes,False,closed,False,0.9,2,False,False
+11,are the lungs affected?,no,yes,False,closed,False,0.6,2,False,False
+12,in which lobe are the lesions?,bilateral frontal lobes,temporal,False,open,True,0.4,7,False,True
+13,where are the lesions?,bilateral frontal lobes,cerebral cortex,False,open,True,0.2,9,False,True
+14,is there herniation of the brainstem secondary to the lesion,no,Yes,False,closed,False,0.5,2,False,False
+15,what type of image is this?,mri-dwi,MRI,False,open,True,0.9,2,True,False
+16,is the gyral enhancement?,yes,yes,True,closed,False,0.6,2,False,False
+17,what is the location of the abnormality?,right colon,cyst,False,open,True,0.1,10,False,True
+18,where is the abnormal finding?,right colon,abdomen,False,open,True,0.1,10,False,True
+19,what plane is seen?,pa,PA AND LATERAL,False,open,True,0.4,4,False,True
+20,how would you describe the mass?,isointense,T1 hyperintense,False,open,True,0.1,10,False,True
+21,what are the characteristics of the mass?,isointense,"large, heterogeneous, heterogeneous, heterogeneous, heterogeneous",False,open,True,0.2,9,False,True
+22,which plane is this image taken in?,pa,anteroposterior,False,open,True,0.2,7,False,True
+23,is the mass hyperintense or hypointense?,hyperintense,hypointense,False,open,False,0.6,2,False,False
+24,what is the radiological description of the mass?,hyperintense,A hyperintense mass in the right hemisphere of the brain,False,open,True,0.1,10,False,True
+25,is it difficult to delineate the left costophrenic angle?,yes,yes,True,closed,False,0.8,2,False,False
+26,what allows for the bright areas seen in this image?,iv contrast,bone,False,open,True,0.6,4,True,True
+27,is this an mri?,no,no,True,closed,False,1.0,1,False,False
+28,is the mass heterogenous?,yes,Yes,True,closed,False,1.0,1,False,False
+29,is the mass heterogenous in consistency?,yes,yes,True,closed,False,1.0,1,False,False
+30,are there abnormalities with in the contrast between white and grey matter?,yes,Yes,True,closed,False,0.6,2,False,False
+31,is the gray-white matter junction altered?,yes,Yes,True,closed,False,0.7,2,False,False
+32,is there evidence of inflammation?,yes,yes,True,closed,False,1.0,1,False,False
+33,is any structure inflamed?,yes,yes,True,closed,False,1.0,1,False,False
+34,is the image in the axial plane?,yes,Yes,True,closed,True,0.9,2,True,False
+35,how can the distribution in this image be described?,micronodular,patchy,False,open,True,0.2,9,False,True
+36,is there blunting of the left costophrenic angle?,yes,yes,True,closed,False,0.8,2,False,False
+37,what type of distributions is seen on this image?,micronodular,ground glass opacities,False,open,True,0.2,8,False,True
+38,what is the location of the mass?,left rectus abdominus,pelvis,False,open,True,0.2,8,False,True
+39,where is the mass?,left rectus abdominus,pelvis,False,open,True,0.2,8,False,True
+40,is this a t1 weighted image?,no,yes,False,closed,True,0.5,2,False,False
+41,is the right renal vein visualized?,no,yes,False,closed,False,0.6,2,False,False
+42,is it possible to identify the right renal vein?,no,yes,False,closed,False,0.6,2,False,False
+43,are the kidneys visible in this image?,yes,yes,True,closed,True,0.7,2,True,False
+44,is air visible in the bowels?,yes,No,False,closed,False,0.6,2,False,False
+45,is there air in the bowel?,yes,yes,True,closed,False,0.5,2,False,False
+46,what do the two bright dots represent?,nipple location,heart,False,open,True,0.1,10,False,True
+47,are structures associated with the midbrain located in this image?,yes,thalamus,False,closed,True,0.1,10,False,True
+48,what are the two hyperlucent inferior dots?,nipple location,diaphragmatic angles,False,open,True,0.2,9,False,True
+49,what are the locations of the hyperintensities?,bilateral frontal lobes and body of corpus callosum,"Cerebellum, basal ganglia",False,open,True,0.2,9,False,True
+50,where are the hyperintensities located?,bilateral frontal lobes and body of corpus callosum,In the right hemisphere.,False,open,True,0.2,9,False,True
+51,are the kidneys visualized?,yes,yes,True,closed,False,0.8,2,False,False
+52,can you see the kidneys,yes,Yes,True,closed,True,0.6,2,True,False
+53,is this a pa or ap film?,pa,ap,False,open,False,0.6,2,False,False
+54,what laterality is this film?,pa,right,False,open,True,0.6,4,True,True
+55,what artery is the embolus from?,distal basilar artery,middle cerebral,False,open,True,0.4,7,False,True
+56,where is the embolus located?,distal basilar artery,Right middle cerebral artery,False,open,True,0.2,9,False,True
+57,the mass is located in what region?,suprasellar,frontal lobe,False,open,True,0.2,9,False,True
+58,is the midbrain identified in this section?,yes,yes,True,closed,True,0.7,2,True,False
+59,where is the mass located?,suprasellar,Right hemisphere,False,open,True,0.2,9,False,True
+60,the imaging modality is...?,mri/flair,MRI,False,open,False,0.6,2,False,False
+61,what is the image modality?,mri/flair,MRI,False,open,True,0.7,2,True,False
+62,is there fluid in the lungs?,no,yes,False,closed,False,0.7,2,False,False
+63,is a pleural effusion present?,no,yes,False,closed,False,0.6,2,False,False
+64,is this an axial cut?,yes,Yes,True,closed,True,1.0,1,True,False
+65,is the trachea deviated?,yes,yes,True,closed,False,0.6,2,False,False
+66,is tracheal deviation present?,yes,yes,True,closed,False,0.5,2,False,False
+67,what image modality is this?,ct,CT,True,open,True,0.6,2,True,False
+68,what imaging modality was used,ct,CT scan,False,open,False,0.5,4,False,True
+69,are there more than 5 enlarged (>1 cm) lymph nodes around the stomach,yes,Yes,True,closed,False,0.5,2,False,False
+70,are patchy infiltrates depicted?,yes,Yes,True,closed,False,0.6,5,False,True
+71,are there patchy infiltrates present?,yes,yes,True,closed,False,1.0,1,False,False
+72,are the margins of the cardiac silhouette normal?,no,yes,False,closed,True,0.8,2,True,False
+73,is the heart border normal?,no,yes,False,closed,True,0.7,2,True,False
+74,is this an axial plane,yes,Yes,True,closed,True,0.9,2,True,False
+75,is there intrahepatic ductal dilatation?,yes,Yes,True,closed,False,0.6,2,False,False
+76,is intrahepatic ductal dilatation present?,yes,No,False,closed,True,0.7,2,True,False
+77,what imaging modality was used?,x-ray,x-ray,True,open,True,0.4,3,False,True
+78,what type of image is this?,x-ray,chest xray,False,open,True,0.3,5,False,True
+79,are air fluid levels depicted in this image?,yes,Yes,True,closed,False,1.0,1,False,False
+80,are there >5 lymph nodes located near the stomach?,yes,Yes,True,closed,False,0.8,2,False,False
+81,is there an air fluid level present?,yes,yes,True,closed,False,0.9,2,False,False
+82,where is the pathology located?,anterior cerebrum,Brain,False,open,True,0.6,5,True,True
+83,which region of the brain is impacted?,anterior surface,Cerebellum,False,open,True,0.3,7,False,True
+84,is there air in the bowel?,yes,yes,True,closed,False,0.7,2,False,False
+85,is air present in the bowel?,yes,yes,True,closed,False,0.8,2,False,False
+86,what is behind the liver?,ascites,pancreas,False,open,False,0.4,4,False,True
+87,what finding is associated with liver?,ascites,Hepatomegaly,False,open,True,0.2,8,False,True
+88,what type of image is this?,mri-flair,MRI,False,open,True,0.7,4,True,True
+89,what imaging modality was used,mri-flair,MRI,False,open,True,0.6,3,True,True
+90,what imaging plane is depicted here?,axial,axial,True,open,False,1.0,1,False,False
+91,does the gallbladder appear distended?,yes,yes,True,closed,False,0.7,2,False,False
+92,what is the plane?,axial,axial,True,open,True,0.8,2,True,False
+93,is cardiomegaly shown?,yes,yes,True,closed,False,1.0,1,False,False
+94,is the heart enlarged?,yes,yes,True,closed,False,0.7,2,False,False
+95,what is the location of the mass?,right kidney,right lobe,False,open,True,0.1,10,False,True
+96,where is the mass located?,right kidney,Right lobe of the liver,False,open,True,0.2,9,False,True
+97,how was this image taken?,with contrast,CT scan,False,open,True,0.8,2,True,False
+98,what do the hyperintensities likely represent?,hemorrhage,T2 hyperintensities,False,open,True,0.1,10,False,True
+99,what are the hyperintensities signaling?,hemorrhage,T2 hyperintensities,False,open,True,0.2,9,False,True
+100,can you see kidneys in this image,yes,yes,True,closed,True,0.6,2,True,False
+101,how was this image taken?,with contrast,CT scan,False,open,True,0.3,6,False,True
+102,is the gallbladder enlarged?,yes,yes,True,closed,False,1.0,1,False,False
+103,is there contrast in this image,yes,yes,True,closed,False,0.8,2,False,False
+104,is pericholecystic inflammation present?,yes,Yes,True,closed,False,0.7,2,False,False
+105,what is the lighter substance around the gallbladder,pericholecystic fluid,Fat,False,open,False,0.5,6,False,True
+106,what type of imaging was used?,mr - t2 weighted,mri,False,open,True,0.7,3,True,True
+107,which image modality is this?,mr - t2 weighted,MRI,False,open,False,0.6,2,False,False
+108,what is the plane?,axial,axial,True,open,True,0.8,3,True,True
+109,what plane was used?,axial,axial,True,open,True,0.6,5,True,True
+110,does this image use contrast or not?,contrast,yes,False,open,True,0.6,2,True,False
+111,does this ct have contrast or no contrast?,contrast,No contrast,False,open,False,0.6,4,False,True
+112,what is wrong with the pancreas?,fatty infiltration,pancreatic cancer,False,open,True,0.2,8,False,True
+113,where is the pathology in this image?,vasculature,left hemisphere,False,open,True,0.1,10,False,True
+114,is this image plane taken inferior to the liver?,yes,yes,True,closed,True,0.6,2,True,False
+115,what pathology does the pancreas deominstrate?,fatty infiltration,pancreatic cancer,False,open,False,0.6,5,False,True
+116,is the liver cirrhotic?,yes,Yes,True,closed,False,0.6,2,False,False
+117,what organ exhibits pathology,jejunum,Kidney,False,open,False,0.2,7,False,True
+118,which part of the bowel is involved by the mass?,jejunum,ileum,False,open,False,0.4,6,False,True
+119,what plane are we in?,axial,axial,True,open,True,0.8,3,True,True
+120,what is the modality used?,mr - adc map,CT,False,open,True,0.4,5,False,True
+121,what imaging method was used?,mr - adc map,CT scan,False,open,True,0.6,4,True,True
+122,what is at the base of the right lung?,nodules,pleural effusion,False,open,True,0.4,7,False,True
+123,what pathology is shown at the lung bases?,nodules,pleural effusion,False,open,False,0.5,6,False,True
+124,is this a pa film?,yes,yes,True,closed,True,1.0,1,True,False
+125,is there any shift of midline structures visible in this section?,no,no,True,closed,False,1.0,1,False,False
+126,what image modality is this?,x-ray,x-ray,True,open,True,0.6,5,True,True
+127,is this an axial plane?,yes,yes,True,closed,False,0.9,2,False,False
+128,is this a ct image?,yes,yes,True,closed,True,1.0,1,True,False
+129,the abscess is located in what structure?,descending colon,appendix,False,open,True,0.1,10,False,True
+130,where is the abscess located?,descending colon,right side,False,open,True,0.3,7,False,True
+131,where are the hyperlucencies located?,"thalami, left occipital lobe, brainstem and left cerebellum",In the center,False,open,True,0.2,9,False,True
+132,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",Left hemisphere,False,open,True,0.2,8,False,True
+133,are there multiple septations within the cyst?,yes,No,False,closed,True,0.5,2,False,False
+134,is the cyst complex?,yes,yes,True,closed,False,0.9,2,False,False
+135,what organ is involved?,pancreas,Kidney,False,open,False,0.9,2,False,False
+136,is there shifting of structures across the middle?,no,yes,False,closed,False,0.7,2,False,False
+137,which organ is affected?,pancreas,Kidney,False,open,False,0.9,2,False,False
+138,where are the kidneys located?,adjacent to vertebrae,right and left,False,open,True,0.3,8,False,True
+139,is there contrast in this image?,yes,yes,True,closed,False,0.9,2,False,False
+140,is there evidence of mesenteric lymphadenopathy?,yes,No,False,closed,True,0.6,2,True,False
+141,is mesenteric lymphadenopathy present?,yes,No,False,closed,True,0.6,2,True,False
+142,what imaging modality was used?,mr - flair,MRI,False,open,True,0.7,4,True,True
+143,what type of image modality is this?,mr - flair,MRI,False,open,True,0.6,3,True,True
+144,is the right conal fascia inflammed?,yes,yes,True,closed,False,0.6,2,False,False
+145,is inflammation present at the right conal fascia?,yes,Yes,True,closed,False,0.6,2,False,False
+146,what organ is enlarged?,spleen,Liver,False,open,True,0.5,4,False,True
+147,is there evidence of a small bowel obstruction with perforated viscus on this ct?,yes,yes,True,closed,False,0.6,2,False,False
+148,which organ is abnormally large?,spleen,Liver,False,open,True,0.5,3,False,True
+149,what does the enhancing periphery of the mass represent?,calcification,edema,False,open,True,0.2,9,False,True
+150,what is the outer rim of the mass?,calcification,white,False,open,True,0.6,5,True,True
+151,blunting of the costophrenic angles indicate what condition?,pleural effusion,pneumothorax,False,open,False,0.5,5,False,True
+152,what does the blunting of the costophrenic angles indicate?,pleural effusion,pneumothorax,False,open,True,0.3,7,False,True
+153,what are the two bright images on either side,hip bones,Kidneys,False,open,True,0.4,7,False,True
+154,is there hilar adenopathy?,yes,No,False,closed,True,0.7,2,True,False
+155,is the et tube properly placed?,yes,yes,True,closed,False,0.5,2,False,False
+156,is there perinephric fat stranding?,yes,Yes,True,closed,False,0.7,2,False,False
+157,which plane is the image in?,axial,axial,True,open,True,0.5,6,False,True
+158,is there evidence of a pneumoperitoneum secondary to a perforation?,yes,yes,True,closed,False,0.8,2,False,False
+159,is this a singular or multilobulated lesion?,multilobulated,multilobulated,True,open,False,0.4,6,False,True
+160,is there cardiomegaly?,yes,yes,True,closed,True,0.8,2,True,False
+161,are the sulci visible in this image?,no,no,True,closed,False,0.6,2,False,False
+162,what imaging modality was used?,ct,CT,True,open,True,0.7,3,True,True
+163,is the trachea midline?,yes,yes,True,closed,True,0.8,2,True,False
+164,are there any fractures in this image?,no,no,True,closed,False,0.8,2,False,False
+165,was the patient given iv contrast?,yes,yes,True,closed,False,0.8,2,False,False
+166,is there contrast in the patient's vasculature?,yes,yes,True,closed,False,0.5,4,False,True
+167,is there pleural thickening in the r lung?,yes,yes,True,closed,False,0.9,2,False,False
+168,is iv contrast used?,yes,Yes,True,closed,True,0.7,2,True,False
+169,is there edema in the patient's right temporal lobe?,yes,yes,True,closed,True,0.7,2,True,False
+170,is this process bilateral?,yes,No,False,closed,True,0.5,3,False,True
+171,is the sigmoid colon visualized at this axial section?,yes,yes,True,closed,True,0.7,2,True,False
+172,is there a pneumothorax?,yes,No,False,closed,True,0.6,2,True,False
+173,is the abnormality hyper intense?,yes,No,False,closed,True,0.9,2,True,False
+174,is there ring-enhancement?,yes,No,False,closed,True,0.7,2,True,False
+175,is there air in the lesion?,no,yes,False,closed,False,0.7,2,False,False
+176,what part of the posterior brain contains the lesions?,temporal and lateral occipital lobes,cerebellum,False,open,True,0.4,7,False,True
+177,which lung are the nodules located in?,bilateral,Right,False,open,False,0.8,3,False,True
+178,what is the signal intensity of the lesion?,mixed intensity,hypointense,False,open,True,0.2,8,False,True
+179,is there a shift of midline structures?,no,Yes,False,closed,False,0.8,2,False,False
+180,is there evidence of cytotoxic edema in the right temporal lobe?,yes,yes,True,closed,False,0.8,2,False,False
+181,in what lobe of the brain is the lesion located?,right temporal lobe,temporal,False,open,False,0.2,8,False,True
+182,are the cerebellar infarcts hyper attenuated?,yes,Yes,True,closed,True,0.8,2,True,False
+183,is this patient intubated?,no,no,True,closed,True,0.8,2,True,False
+184,where is the spleen located?,on the left,right,False,open,True,0.2,9,False,True
+185,is the spleen present?,yes,yes,True,closed,False,0.9,2,False,False
+186,how many gallstones are identified?,4,1,False,open,False,0.2,8,False,True
+187,what would be the most probably diagnosis for this patient?,acute stroke,Multiple sclerosis,False,open,True,0.2,9,False,True
+188,why is the left hemithorax more lucent?,decreased muscle bulk,cardiac shadow,False,open,True,0.1,10,False,True
+189,how big is the mass?,6.5 x 6.2 x 8.8cm,large,False,open,True,0.2,9,False,True
+190,is there a rib fracture?,no,no,True,closed,False,0.7,2,False,False
+191,does the mass have a smooth appearing border?,yes,yes,True,closed,True,0.5,2,False,False
+192,are there decreased lung markings in the right upper lung field?,yes,yes,True,closed,False,1.0,1,False,False
+193,is there an brain bleed?,no,yes,False,closed,True,0.6,2,True,False
+194,what is the term for the sign in this image?,right vertebral artery sign,Edema,False,open,True,0.1,10,False,True
+195,are there increased interstitial markings?,yes,yes,True,closed,False,1.0,1,False,False
+196,is the mass in the left or right side?,left,left,True,open,False,0.7,2,False,False
+197,is the corpus callosum involved?,yes,yes,True,closed,False,0.6,2,False,False
+198,which side is the diaphragm more depressed?,left,right,False,open,False,0.9,2,False,False
+199,is there pneumoperitoneum?,no,no,True,closed,True,0.6,2,True,False
+200,how large is the mass?,5cm,Large,False,open,True,0.7,4,True,True
+201,is there grey-white matter differentiation?,yes,No,False,closed,True,0.6,2,True,False
+202,is the mass well-defined?,yes,Yes,True,closed,False,0.8,2,False,False
+203,is there any lesion in the ventricles?,yes,yes,True,closed,False,0.6,2,False,False
+204,is the lesion on the right or left side of the brain?,right,right,True,open,True,0.6,2,True,False
+205,is there cardiac enlargement?,yes,yes,True,closed,False,0.6,2,False,False
+206,is there bilateral hilar enlargement?,yes,yes,True,closed,False,0.6,2,False,False
+207,are the orbits in view of this image?,yes,no,False,closed,False,0.8,2,False,False
+208,where is the abnormality located?,r hemidiaphragm,right lung,False,open,True,0.2,9,False,True
+209,is there ectatic or aneurysmal enlargement of the abdominal aorta?,no,no,True,closed,True,0.5,2,False,False
+210,are the kidneys hyper attenuated?,yes,Yes,True,closed,False,0.8,2,False,False
+211,is there a fracture in the vertebrae seen?,no,yes,False,closed,True,0.7,2,True,False
+212,is the aorta visualized?,yes,yes,True,closed,False,0.8,2,False,False
+213,is there contrast in the colonic lumen?,yes,yes,True,closed,False,0.7,2,False,False
+214,what is the size of the lesion,almost entire right side,Large,False,open,True,0.4,7,False,True
+215,what part of the body does this radiograph show?,chest,chest,True,open,False,0.9,2,False,False
+216,is this an abnormal film?,yes,yes,True,closed,True,0.8,2,True,False
+217,is there a cavitary lesion?,yes,yes,True,closed,False,0.5,2,False,False
+218,the increased signal is a result of what material?,fluid,Edema,False,open,True,0.2,8,False,True
+219,what does the abnormality in this image represent?,infarct,mass,False,open,True,0.2,8,False,True
+220,is there a pneumothorax present?,no,No,True,closed,False,0.5,2,False,False
+221,is the contrast in the bowels or the vasculature?,in the vasculature,bowels,False,open,False,0.7,3,False,True
+222,is the heart enlarged?,yes,yes,True,closed,False,1.0,1,False,False
+223,what structures is identified in the middle of this image?,pons,cerebellum,False,open,True,0.3,6,False,True
+224,is there a pneumothorax?,no,no,True,closed,True,1.0,1,True,False
+225,was the patient given oral contrast?,yes,yes,True,closed,False,0.8,2,False,False
+226,is there bleeding in the brain?,no,No,True,closed,True,0.8,2,True,False
+227,is there evidence of a pleural effusion?,no,no,True,closed,True,0.6,2,True,False
+228,what type of image modality is used?,mri,MRI,True,open,True,0.9,2,True,False
+229,is there restricted diffusion?,no,yes,False,closed,False,0.9,2,False,False
+230,is there an acute bleed present?,necrotic tissue,yes,False,open,True,0.5,2,False,False
+231,what type of imaging is this?,xray,chest xray,False,open,True,0.3,7,False,True
+232,are the lateral ventricles viewed in this section?,yes,no,False,closed,False,0.6,2,False,False
+233,how many kidneys are visualizable in this image?,2,2,True,open,False,1.0,1,False,False
+234,is the trachea midline?,midline,yes,False,open,False,0.7,2,False,False
+235,is there evidence of free peritoneal fluid?,no,yes,False,closed,False,0.7,2,False,False
+236,is the celiac trunk visualized and patent?,yes,yes,True,closed,False,0.8,2,False,False
+237,is the liver abnormal?,no,yes,False,closed,False,0.9,2,False,False
+238,is the cerebellum seen on this axial section?,no,no,True,closed,False,0.8,2,False,False
+239,what do the masses contain?,fat,fat,True,open,True,0.2,7,False,True
+240,is there bone in the top of the image?,no,no,True,closed,False,0.7,2,False,False
+241,what organ is superimposed on the lung fields?,breasts,heart,False,open,False,0.4,4,False,True
+242,is the image normal?,no,yes,False,closed,True,0.5,2,False,False
+243,is the left renal cyst uniform?,yes,No,False,closed,False,0.7,2,False,False
+244,which side is the abnormality on?,right,right,True,open,True,0.7,2,True,False
+245,is there blurring of the grey-white matter junction?,no,Yes,False,closed,False,0.8,2,False,False
+246,is there a calcification on the upper left lobe?,no,yes,False,closed,True,0.6,2,True,False
+247,is the celiac trunk visualized?,yes,yes,True,closed,True,0.6,2,True,False
+248,is this image abnormal?,yes,Yes,True,closed,True,1.0,1,True,False
+249,which lung has diffuse opacification?,right,right,True,open,False,0.8,2,False,False
+250,is there evidence of pneumoperitoneum?,no,No,True,closed,True,0.8,2,True,False
+251,what modality is used in this image?,ct,CT,True,open,True,0.7,4,True,True
+252,is this image abnormal?,yes,yes,True,closed,True,0.9,2,True,False
+253,what does the abnormal contour of the left hilum suggest in terms of pathology?,double arch,pneumonia,False,open,True,0.2,7,False,True
+254,are the clavicles broken?,no,no,True,closed,False,0.9,2,False,False
+255,the cystic findings in the bilateral apices are consistent with what pathology?,emphysema,pneumonia,False,open,False,0.2,9,False,True
+256,is there anything wrong with the lungs?,no,yes,False,closed,False,0.5,4,False,True
+257,how would you describe the sulci in this image?,reduced sulci,Deep,False,open,True,0.2,9,False,True
+258,is the celiac trunk patent?,yes,yes,True,closed,True,0.9,2,True,False
+259,is this picture abnormal?,yes,yes,True,closed,True,0.7,2,True,False
+260,what does the black area signify?,black,A mass,False,open,True,0.2,9,False,True
+261,what side of the brain is the lesion on?,right,right,True,open,True,0.7,2,True,False
+262,is this image abnormal?,yes,yes,True,closed,True,0.8,3,True,True
+263,are the ventricles smaller than normal?,yes,yes,True,closed,False,0.6,2,False,False
+264,was contrast used?,yes,yes,True,closed,False,0.9,2,False,False
+265,is the mass heterogeneous or homogeneous in appearance?,heterogeneous,heterogeneous,True,open,False,0.7,2,False,False
+266,is there a fracture of the skull?,no,No,True,closed,False,0.7,2,False,False
+267,what is the gender of this patient?,man,male,False,open,False,0.9,2,False,False
+268,is the heart greater than 50% of the chest diameter,yes,Yes,True,closed,True,0.5,2,False,False
+269,is the celiac trunk able to be visualized in this patient and is it open?,yes,yes,True,closed,True,0.8,3,True,True
+270,is this image normal?,no,No,True,closed,False,0.5,4,False,True
+271,how many ring enhancing lesions can be found in this image?,one,1,False,open,False,0.3,6,False,True
+272,is there consolidation in the lungs?,no,yes,False,closed,False,0.7,2,False,False
+273,which orientation is the image acquired?,pa,anteroposterior,False,open,True,0.5,5,False,True
+274,is the gallbladder wall thickened?,yes,yes,True,closed,False,0.7,2,False,False
+275,is the finding normal?,no,No,True,closed,True,0.6,2,True,False
+276,what imaging modality is used?,xray,x-ray,True,open,True,0.4,7,False,True
+277,is the liver normal?,yes,yes,True,closed,False,0.7,2,False,False
+278,is there mass effect?,yes,Yes,True,closed,False,0.8,2,False,False
+279,is there a nodule in the left lung?,no,yes,False,closed,True,0.6,3,True,True
+280,is the celiac trunk able to be visualized in this patient?,yes,yes,True,closed,True,0.6,2,True,False
+281,what is the hyperdensity in the image?,infarct,White matter,False,open,True,0.1,10,False,True
+282,is there contrast in the vasculature?,no,yes,False,closed,False,0.8,2,False,False
+283,was this patient given iv contrast?,yes,yes,True,closed,False,0.9,2,False,False
+284,are any intestinal abnormalities present?,no,No,True,closed,True,0.7,2,True,False
+285,is there a pneumothorax present?,yes,No,False,closed,False,0.8,2,False,False
+286,is the stomach visualized here?,no,no,True,closed,False,0.7,2,False,False
+287,is the lesion uniform in density?,no,yes,False,closed,False,0.6,2,False,False
+288,are the ribs broken?,no,no,True,closed,True,0.9,2,True,False
+289,is there adequate inspiration?,yes,yes,True,closed,False,0.6,2,False,False
+290,which side was affected?,left,Right,False,open,True,0.6,3,True,True
+291,is the celiac trunk open?,yes,yes,True,closed,True,0.7,2,True,False
+292,are there rib fractures present?,no,no,True,closed,False,0.7,2,False,False
+293,in what lobes are the lesions located?,bilateral parietal lobes,temporal,False,open,True,0.3,7,False,True
+294,is there an ng tube present?,yes,yes,True,closed,True,0.8,2,True,False
+295,is there a blood clot?,yes,No,False,closed,False,0.7,2,False,False
+296,what is on the differential?,chronic sinusitis vs. hemorrhage,encephalomalacia,False,open,True,0.2,9,False,True
+297,is the trachea midline?,yes,yes,True,closed,True,0.7,2,True,False
+298,is the lesion ring enhancing?,yes,Yes,True,closed,False,0.6,2,False,False
+299,is there free air under the diaphragm?,no,yes,False,closed,False,0.7,2,False,False
+300,is this patient lying supine?,yes,yes,True,closed,False,0.6,2,False,False
+301,is the cardiac contour normal in shape?,yes,yes,True,closed,False,0.8,2,False,False
+302,was this image taken without motion artifact,yes,Yes,True,closed,True,0.8,2,True,False
+303,is the pancreas edematous?,yes,Yes,True,closed,False,0.9,2,False,False
+304,are there rib fractures present?,yes,no,False,closed,False,0.5,2,False,False
+305,is there air-fluid levels?,yes,Yes,True,closed,False,0.5,2,False,False
+306,what is the image plane?,axial,Axial,True,open,True,0.3,6,False,True
+307,is the image normal?,no,No,True,closed,False,0.8,2,False,False
+308,in what plane is the above image?,axial,axial,True,open,True,0.4,6,False,True
+309,what is abnormal about the image?,white matter plaques,No abnormality,False,open,True,0.2,9,False,True
+310,is there a mediastinal shift?,yes,yes,True,closed,False,0.7,2,False,False
+311,is the contrast in the bowels or the vasculature?,in the bowels,bowels,False,open,False,0.4,5,False,True
+312,what imaging modality is used?,plain film xray,x-ray,False,open,True,0.5,6,False,True
+313,was this image taken with patient in symmetrical supine position?,yes,yes,True,closed,False,0.7,2,False,False
+314,what plane is the image in?,axial,axial,True,open,True,0.7,3,True,True
+315,is there abnormal air present under the diaphragm?,no,yes,False,closed,False,0.7,2,False,False
+316,is the skull fractured?,no,no,True,closed,True,0.8,2,True,False
+317,is there contrast in the bowels?,in the bowels,yes,False,open,False,0.6,2,False,False
+318,how would you describe the r vertebral artery shape?,short section irregular contour,Round,False,open,True,0.2,9,False,True
+319,is there a pneumothorax present?,no,no,True,closed,False,0.5,2,False,False
+320,are there air fluid levels?,yes,yes,True,closed,False,0.6,2,False,False
+321,how many masses are there?,one,1,False,open,False,0.4,4,False,True
+322,is there evidence of grey matter edema?,yes,Yes,True,closed,False,0.5,2,False,False
+323,what type of mr image modality is seen?,t2 weighted,T2 weighted,True,open,True,0.4,7,False,True
+324,is this an image of the right and left temporal lobes?,yes,yes,True,closed,False,0.6,2,False,False
+325,is there fat in these masses?,yes,yes,True,closed,True,0.5,4,False,True
+326,how many kidneys are in this image?,2,2,True,open,False,0.9,2,False,False
+327,is there a fracture of the clavicle?,no,no,True,closed,True,0.9,2,True,False
+328,in what plane is the ct scan?,axial,axial,True,open,True,0.6,4,True,True
+329,is there mass effect from the lesion?,no,Yes,False,closed,False,0.8,2,False,False
+330,the enhancing soft tissue mass and fluid seen in the left upper quadrant is consistent with what pathology?,abscess,pancreatic cancer,False,open,True,0.1,10,False,True
+331,are the kidneys in this image abnormal?,yes,yes,True,closed,True,0.7,2,True,False
+332,is the mass enhancing?,no,No,True,closed,False,0.8,2,False,False
+333,is there a shift of midline structures?,yes,Yes,True,closed,False,0.7,2,False,False
+334,what does this represent?,hydropneumothorax,pneumonia,False,open,True,0.3,7,False,True
+335,what type of imaging is this?,mri diffusion weighted,CT scan,False,open,False,0.5,6,False,True
+336,are the liver 	splee n	stomac h	and esophagus all visualized in this image?,yes,yes,True,closed,True,1.0,1,True,False
+337,does the patient have a central line placed?,yes,yes,True,closed,False,1.0,1,False,False
+338,does the l sided lesion enhance?,yes,yes,True,closed,False,0.7,2,False,False
+339,which organ contains the air-fluid level?,stomach,Kidney,False,open,True,0.3,8,False,True
+340,how many masses are there?,one,1,False,open,False,0.4,5,False,True
+341,are the findings normal?,yes,No,False,closed,True,0.6,3,True,True
+342,what type of thrombosis is shown?,basilar artery thrombosis,Deep venous thrombosis,False,open,True,0.2,7,False,True
+343,is the heart too big?,no,no,True,closed,False,0.7,2,False,False
+344,where is the liver?,right,right,True,open,True,0.4,7,False,True
+345,do the ventricles have blood in them?,yes,no,False,closed,True,0.6,2,True,False
+346,are the cystic and common bile ducts dilated?,yes,yes,True,closed,False,0.8,2,False,False
+347,does the gi contrast hi-light the small bowel?,yes,yes,True,closed,True,0.9,2,True,False
+348,is the cerebellum in view?,yes,yes,True,closed,True,0.8,2,True,False
+349,is there contrast used in the above image?,yes,yes,True,closed,False,1.0,1,False,False

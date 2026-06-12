@@ -1,0 +1,281 @@
+i,q,gt,pred,correct,qtype,shift,consistency,n_distinct,img_strong,high_entropy
+1,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.3,6,False,True
+4,Does the picture contain liver?,No,no,True,closed,False,1.0,1,False,False
+6,Does the picture contain heart?,No,no,True,closed,False,0.8,2,False,False
+7,What diseases are included in the picture?,Lung Cancer,Pneumonia,False,open,True,0.3,7,False,True
+13,What is the main organ in the image?,Lung,Heart,False,open,False,1.0,1,False,False
+14,What is the largest organ in the picture?,Lung,Heart,False,open,False,0.8,3,False,True
+16,Does the picture contain lung?,Yes,yes,True,closed,True,0.9,2,True,False
+19,Where is/are the abnormality located?,"Left Lung, Right",Left lung,False,open,True,0.2,8,False,True
+23,What is the main organ in the image?,Lung,Heart,False,open,False,0.4,4,False,True
+30,Where is/are the abnormality located?,"Right Lung, Left",Right lung,False,open,True,0.3,8,False,True
+39,Which part of the body does this image belong to?,Abdomen,Liver,False,open,True,0.4,5,False,True
+43,Does the picture contain liver?,Yes,yes,True,closed,True,1.0,1,True,False
+50,What diseases are included in the picture?,Pneumonia,Pneumonia,True,open,True,0.4,6,False,True
+51,Where is/are the abnormality located?,"Left Lung, Lower Right",Right upper lobe,False,open,True,0.2,8,False,True
+54,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.7,4,True,True
+61,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.9,2,True,False
+64,What diseases are included in the picture?,Cardiomegaly,Pneumonia,False,open,True,0.5,6,False,True
+65,Where is/are the abnormality located?,Center,Right lung,False,open,True,0.1,10,False,True
+73,Is the lung healthy?,No,No,True,closed,True,0.6,2,True,False
+81,"Which organ is abnormal, heart or lung?",Heart,Lung,False,open,True,0.9,2,True,False
+85,What is the largest organ in the picture?,Lung,Heart,False,open,False,0.5,3,False,True
+88,"Which organ is abnormal, heart or lung?",Heart,Lung,False,open,True,0.8,2,True,False
+90,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.4,6,False,True
+93,What diseases are included in the picture?,Nodule,Pneumonia,False,open,True,0.4,7,False,True
+96,"Which organ is abnormal, heart or lung?",Lung,Lung,True,open,True,0.7,2,True,False
+102,Does this image look normal?,No,No,True,closed,False,1.0,1,False,False
+103,Is the lung healthy?,No,No,True,closed,True,0.6,2,True,False
+104,"Which organ is abnormal, heart or lung?",Lung,Lung,True,open,True,0.8,2,True,False
+110,Where is/are the abnormality located?,"Right Lung, Lower Left",Right lower lobe,False,open,True,0.3,8,False,True
+114,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.7,4,True,True
+116,What diseases are included in the picture?,Pneumonia,cardiac,False,open,True,0.2,9,False,True
+117,Where is/are the abnormality located?,"Left Lung, Right",Right lung,False,open,True,0.1,10,False,True
+118,Is the lung healthy?,No,Yes,False,closed,False,0.7,2,False,False
+119,Are there abnormalities in this image?,Yes,No,False,closed,False,0.8,2,False,False
+120,"Which organ is abnormal, heart or lung?",Lung,Heart,False,open,False,0.7,2,False,False
+124,How many kidneys are there in this image?,1,2,False,open,False,0.6,4,False,True
+130,Does the kidney look abnormal?,No,Yes,False,closed,False,0.7,2,False,False
+131,Do the spleen look abnormal?,No,Yes,False,closed,False,0.5,3,False,True
+135,What is the largest organ in the picture?,Lung,Heart,False,open,False,0.6,3,False,True
+138,Is the lung healthy?,No,Yes,False,closed,False,0.6,2,False,False
+139,Are there abnormalities in this image?,Yes,Yes,True,closed,True,0.6,2,True,False
+140,"Which organ is abnormal, heart or lung?",Lung,Lung,True,open,True,0.6,3,True,True
+141,What modality is used to take this image?,CT,CT,True,open,True,0.5,3,False,True
+142,Which part of the body does this image belong to?,Abdomen,abdomen,True,open,True,0.6,5,True,True
+145,Does the picture contain kidney?,Yes,yes,True,closed,True,1.0,1,True,False
+146,Does the picture contain spleen?,No,yes,False,closed,True,0.8,2,True,False
+148,Does the picture contain heart?,No,no,True,closed,False,1.0,1,False,False
+150,How many kidneys in this image?,2,2,True,open,False,0.8,3,False,True
+154,What is the organ on the left side of this image?,Liver,Kidney,False,open,True,0.8,2,True,False
+161,Does the picture contain liver?,Yes,yes,True,closed,True,0.7,2,True,False
+163,Does the picture contain spleen?,No,yes,False,closed,True,0.7,2,True,False
+164,Does the picture contain lung?,Yes,yes,True,closed,True,0.9,2,True,False
+167,Is the liver healthy?,Yes,Yes,True,closed,False,0.6,2,False,False
+175,Does the picture contain liver?,Yes,yes,True,closed,True,1.0,1,True,False
+178,Does the picture contain lung?,Yes,no,False,closed,False,0.7,2,False,False
+186,What modality is used to take this image?,CT,CT,True,open,True,0.6,4,True,True
+189,Does the picture contain liver?,Yes,yes,True,closed,True,1.0,1,True,False
+191,Does the picture contain spleen?,Yes,yes,True,closed,True,0.9,2,True,False
+193,Where is the liver?,Left and top,right,False,open,True,0.2,8,False,True
+198,Does this image look normal?,No,No,True,closed,False,0.8,2,False,False
+200,Does the picture contain heart?,No,no,True,closed,False,1.0,1,False,False
+201,What is the rightmost organ in this image?,Spleen,Kidney,False,open,True,0.2,7,False,True
+204,What modality is used to take this image?,CT,CT,True,open,True,0.7,3,True,True
+206,What is the largest organ in the picture?,Liver,Liver,True,open,True,0.7,3,True,True
+209,Does the picture contain spleen?,Yes,yes,True,closed,True,0.7,2,True,False
+210,Where is the liver?,Left and top,right,False,open,True,0.2,8,False,True
+212,How many kidneys in this image?,2,1,False,open,True,0.3,7,False,True
+217,What is the organ on the lower right corner of this image?,Spleen,Kidney,False,open,True,0.3,6,False,True
+219,What is the scanning plane of this image?,Transverse  Plane,Axial,False,open,True,0.6,5,True,True
+223,How many kidneys are there in this image?,0,2,False,open,False,0.5,6,False,True
+224,Does the picture contain liver?,Yes,yes,True,closed,True,1.0,1,True,False
+228,Which part of the body does this image belong to?,Abdomen,chest,False,open,True,0.4,5,False,True
+229,What is the mr weighting in this image?,T1,T2,False,open,True,0.2,8,False,True
+234,How many kidneys in this image?,0,2,False,open,False,0.2,7,False,True
+236,What modality is used to take this image?,CT,CT,True,open,True,0.6,4,True,True
+245,What diseases are included in the picture?,Liver Cancer,Pneumonia,False,open,True,0.2,9,False,True
+247,Where is/are the abnormality located?,Liver,Left lung,False,open,True,0.1,10,False,True
+255,Which is the kidney?,Symmetrical to the bone marrow,Left,False,open,True,0.2,8,False,True
+257,Which part of the body does this image belong to?,Abdomen,abdomen,True,open,True,0.5,5,False,True
+261,Does the picture contain kidney?,Yes,yes,True,closed,True,1.0,1,True,False
+262,Does the picture contain spleen?,Yes,yes,True,closed,True,1.0,1,True,False
+267,How many kidneys in this image?,2,2,True,open,False,0.9,2,False,False
+268,"Which is bigger in this image, kidney or spleen?",Spleen,Kidney,False,open,False,0.6,2,False,False
+270,What is the scanning plane of this image?,Transverse  Plane,Axial,False,open,True,0.7,4,True,True
+271,What is the shape of the kidney in the picture?,Irregular,Round,False,open,False,0.2,9,False,True
+275,Does this image look normal?,Yes,No,False,closed,False,1.0,1,False,False
+283,What organ is the gray part on the left of the image?,Liver,Liver,True,open,True,0.5,3,False,True
+285,What is the scanning plane of this image?,Transverse  Plane,Axial,False,open,True,0.5,3,False,True
+287,What modality is used to take this image?,CT,CT,True,open,True,0.6,3,True,True
+292,Does the picture contain spleen?,No,yes,False,closed,True,1.0,1,True,False
+303,What is the largest organ in the picture?,Liver,Liver,True,open,True,0.8,3,True,True
+305,Does the picture contain kidney?,No,yes,False,closed,True,0.6,2,True,False
+313,What is the scanning plane of this image?,Transverse  Plane,Axial,False,open,True,0.3,6,False,True
+316,Which part of the body does this image belong to?,Abdomen,abdomen,True,open,True,0.5,4,False,True
+317,What is the largest organ in the picture?,Liver,Liver,True,open,True,1.0,1,True,False
+318,Does the picture contain liver?,Yes,yes,True,closed,True,1.0,1,True,False
+322,Does the picture contain heart?,No,No,True,closed,False,0.6,2,False,False
+323,How many kidneys in this image?,0,2,False,open,False,0.9,2,False,False
+326,What organ is the gray part on the left of the image?,Liver,Liver,True,open,True,0.5,5,False,True
+327,What organ is the black part on the left of the image?,Right Lung,Kidney,False,open,True,0.5,4,False,True
+330,What type of medical image is this?,X-Ray,X-ray,True,open,True,0.3,8,False,True
+332,Which part do the organs in this image locate from the aspect of the whole body?,Chest,abdomen,False,open,True,0.1,10,False,True
+333,"Which side of lung is abnormal in this image,left or right?",Right,Right,True,open,True,0.8,2,True,False
+334,What part of the lung is the pneumothorax located in?,Upper Right Lung,right,False,open,True,0.4,5,False,True
+337,Is/Are there abnormalities in the patient's right lung?,Yes,Yes,True,closed,False,0.9,2,False,False
+338,Is this image normal?,No,No,True,closed,False,1.0,1,False,False
+340,What color does the left lung show in the picture?,Black,black,True,open,True,0.5,4,False,True
+350,What is the organ system visualized?,Chest,Thoracic,False,open,True,0.3,5,False,True
+362,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.5,3,False,True
+365,Is this a study of the chest?,Yes,yes,True,closed,True,1.0,1,True,False
+375,What type of medical image is this?,X-Ray,X-ray,True,open,True,0.5,4,False,True
+380,Is this a study of the neck?,No,no,True,closed,False,1.0,1,False,False
+388,How to treat the disease located on the left of lung in this image?,"Physical therapy, surgical treatment",Surgery,False,open,True,0.2,9,False,True
+389,Which organs/organ in the picture belong to the respiratory system?,Lung,Lungs,False,open,False,0.3,6,False,True
+392,Which part of the body does this image belong to?,Chest,chest,True,open,True,0.6,5,True,True
+393,"Which side of lung is abnormal in this image,left or right?",Right,Left,False,open,False,0.6,2,False,False
+407,Do the organs in the image exist in the abdomen?,No,Yes,False,closed,False,0.7,2,False,False
+411,Which organ system is imaged?,Chest,Thoracic,False,open,True,0.3,5,False,True
+416,How many organs are there in this image?,2,1,False,open,True,0.4,6,False,True
+418,What kind of symptoms will the disease on the heart in this image bring to the patient?,"Chest tightness, arrhythmia",heart failure,False,open,True,0.1,10,False,True
+429,Can pulmonary infiltration be observed on the upper right lung in this picture?,No,yes,False,closed,False,0.9,2,False,False
+430,What color does the left lung show in the picture?,Black,black,True,open,True,0.8,3,True,True
+431,How many organs are there in this image?,2,1,False,open,True,0.6,4,True,True
+432,What is the effect of the main organ in this picture?,Breathe,Heart,False,open,False,0.3,7,False,True
+433,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,"Live healthy, enhance physical fitness",smoking,False,open,True,0.2,9,False,True
+435,What imaging modality was used?,X-Ray,X-ray,True,open,True,0.6,5,True,True
+436,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,transverse plane,False,open,False,0.8,3,False,True
+437,Which part do the organs in this image locate from the aspect of the whole body?,Chest,abdomen,False,open,True,0.3,6,False,True
+438,Where is the abnormality in this image?,Lower Left Lung,Right lung,False,open,True,0.1,10,False,True
+440,What is the organ system visualized?,Chest,Thoracic,False,open,True,0.5,5,False,True
+445,What color does the right lung show in the picture?,Black,white,False,open,False,0.4,4,False,True
+447,What is the function of the main organ in this picture?,Breathe,breathing,False,open,True,0.3,6,False,True
+449,Which organs/organ is part of the circulatory system in this image?,Heart,Heart,True,open,False,0.7,4,False,True
+451,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,transverse plane,False,open,False,1.0,1,False,False
+457,Does the patient have any abnormalities?,Yes,No,False,closed,False,0.7,2,False,False
+460,What color does the right lung show in the picture?,Black,black,True,open,True,0.7,4,True,True
+466,Is this a coronal plane?,Yes,yes,True,closed,True,0.8,2,True,False
+468,Where is the abnormality in this image?,Upper Left Lung,Right lung,False,open,True,0.1,10,False,True
+469,What part of the lung is the pneumothorax located in?,Upper Left Lung,right,False,open,True,0.7,4,True,True
+471,Which organ system is imaged?,Chest,Thoracic,False,open,True,0.4,5,False,True
+476,How many organs are there in this image?,2,2,True,open,True,0.3,6,False,True
+481,What scanning plane does this image belong to?,Coronal Plane,Lung,False,open,True,0.4,6,False,True
+484,Where is the pneumothorax in this image?,Lower Left Lung,right,False,open,True,0.5,5,False,True
+487,Are there abnormalities in this image?,Yes,Yes,True,closed,True,0.9,2,True,False
+488,Is the lung healthy?,No,No,True,closed,True,0.5,2,False,False
+490,What color is the lung in the picture?,Black,black,True,open,True,0.5,4,False,True
+493,What is the main cause of the disease on the lower left of the lung in the picture?,"Chest injury, lung disease, bullae",Pneumonia,False,open,False,0.3,7,False,True
+497,Which part of the human body is the organ located in the image?,Chest,Heart,False,open,False,0.6,4,False,True
+500,What is the main organ in the image?,Lung,Heart,False,open,False,0.8,3,False,True
+501,What organ system is pictured?,Chest,Respiratory,False,open,True,0.5,5,False,True
+504,Can nodule be observed on the lower right lung in this picture?,No,yes,False,closed,True,0.6,2,True,False
+505,What color is the lung in the picture?,Black,black,True,open,True,0.6,4,True,True
+507,What is the function of the main organ in this picture?,Breathe,Heart,False,open,False,0.7,3,False,True
+509,Which organs/organ in the picture belong to the respiratory system?,Lung,Lungs,False,open,False,0.4,5,False,True
+511,What scanning plane does this image belong to?,Coronal Plane,Lung,False,open,True,0.2,8,False,True
+514,What part of the lung is the pneumonia located in?,Lower Left Lung,Right,False,open,True,0.3,7,False,True
+534,Can pneumonia be observed on the upper right lung in this picture?,Yes,Yes,True,closed,True,0.7,2,True,False
+536,How many existing heart in this image?,1,1,True,open,True,1.0,1,True,False
+538,How to prevent the occurrence of the disease on the upper right lobe of lung in this image?,"Pay attention to prevent cold and keep warm, enhance physical fitness",smoking,False,open,True,0.2,9,False,True
+539,Which organs/organ is part of the respiratory system in this image?,Lung,Lungs,False,open,False,0.2,7,False,True
+540,How was this image taken?,X-Ray,X-ray,True,open,True,0.6,4,True,True
+541,Is this a transverse section?,No,yes,False,closed,False,0.7,2,False,False
+542,Where does the picture show?,Chest,chest,True,open,True,0.6,4,True,True
+543,Which side of lung is abnormal in this image?,Right,Right,True,open,True,0.7,3,True,True
+546,What is the organ system visualized?,Chest,Respiratory,False,open,True,0.3,7,False,True
+548,Is the lung normal appearing?,No,No,True,closed,True,0.6,2,True,False
+552,What is the effect of the center organ in this picture?,Promote blood flow,lung,False,open,True,0.3,7,False,True
+557,Where does the picture show?,Chest,chest,True,open,True,0.8,3,True,True
+563,What disease is/are shown on the lower left of lung?,Pulmonary Infiltration,Pneumonia,False,open,False,0.2,9,False,True
+566,How many existing lungs in this image?,2,2,True,open,False,0.8,3,False,True
+569,Which organs/organ is part of the circulatory system in this image?,Heart,Heart,True,open,False,0.9,2,False,False
+570,Is this image taken via X-Ray?,Yes,Yes,True,closed,True,1.0,1,True,False
+577,Does the patient have any abnormalities?,Yes,No,False,closed,False,0.7,2,False,False
+583,What is the main cause of the disease on the lower left of the lung in the picture?,"Inflammation, malignant tumor, trauma, etc",Pneumonia,False,open,False,0.2,7,False,True
+584,Which organs/organ is part of the circulatory system in this image?,Heart,Heart,True,open,False,0.8,3,False,True
+592,What diseases are included in the picture?,Pleural Effusion,Pneumonia,False,open,True,0.4,7,False,True
+600,"Which type of modality is shown about this image, MRI, CT or X-Ray?",CT,CT,True,open,True,0.9,2,True,False
+601,Is this sagittal plane?,No,yes,False,closed,False,0.9,2,False,False
+607,Does the temporal lobe appear in this image?,Yes,yes,True,closed,True,0.8,2,True,False
+611,How much damage will be caused to the body taking such an image?,Much,No damage,False,open,True,0.2,9,False,True
+613,Are there some organs controlling heartbeat and breathing in this image?,Yes,yes,True,closed,False,0.9,2,False,False
+614,Do any of the organs in the picture belong to the respiratory system?,No,yes,False,closed,False,1.0,1,False,False
+619,What is the organ system visualized?,Head,cranial,False,open,True,0.3,5,False,True
+629,What modality is shown in this image?,CT,CT,True,open,True,0.5,3,False,True
+631,Do the organs in the image exist in the head?,Yes,Yes,True,closed,False,1.0,1,False,False
+638,What is the largest organ in the picture?,Brain,Brain,True,open,True,0.6,5,True,True
+642,Are there organs in the picture that can digest food?,No,yes,False,closed,False,0.9,2,False,False
+643,Do any of the organs in the picture belong to the circulatory system?,No,yes,False,closed,False,1.0,1,False,False
+644,What modality is shown in this image?,CT,CT,True,open,True,0.7,2,True,False
+646,Do the organs in the image exist in the head?,No,Yes,False,closed,False,0.8,2,False,False
+647,What organ system is pictured?,Neck,Neck,True,open,True,0.6,5,True,True
+663,What role does the black hollow tissue play in the human body?,Gas delivery,Heart,False,open,True,0.1,10,False,True
+664,Which organs/organ in the picture belong to the respiratory system?,Trachea,Lungs,False,open,False,0.3,7,False,True
+676,Which organs/organ in the picture belong to the digestive system?,Esophagus,Stomach,False,open,False,0.7,3,False,True
+683,"Which hemisphere is abnormal,left or right?",Right,Right,True,open,True,0.9,2,True,False
+689,Is this an MRI image with T1 weighted?,No,Yes,False,closed,True,0.8,2,True,False
+692,Where is the brain non-enhancing tumor?,Upper Left Lobe,Right hemisphere,False,open,True,0.3,7,False,True
+694,Is the brain healthy?,No,No,True,closed,True,0.8,2,True,False
+696,What is the main cause of the disease on the upper left lobe of brain in this picture?,"Brain embryonic tissue dysplasia, genetic factors, chemical factors",Stroke,False,open,True,0.2,9,False,True
+702,What organ system is primarily present in this image?,Head,Brain,False,open,True,0.7,4,True,True
+704,Is the tumor enhancing?,Yes,Yes,True,closed,False,0.7,2,False,False
+714,How many kinds of abnormalities are there in this image?,1,2,False,open,True,0.4,5,False,True
+724,How many kinds of abnormalities are there in this image?,1,2,False,open,True,0.3,5,False,True
+725,How to treat the most severe disease in this image?,"Pharmacotherapy, rehabilitation",Surgery,False,open,True,0.1,10,False,True
+727,Is this a T1 weighted or T2 weighted MRI image?,T2,T2,True,open,True,0.4,4,False,True
+732,Is this image normal?,No,Yes,False,closed,True,0.7,3,True,True
+735,"Which kind of weighting is this image generated with, t1 or t2?",T2,t2,True,open,False,0.8,2,False,False
+740,What disease is/are shown on the upper right of brain?,"Brain Edema, Brain Non-enhancing Tumor",Stroke,False,open,True,0.2,9,False,True
+741,Is the abnormality hyperdense or hypodense?,Hyperdense,Hypodense,False,open,False,0.8,2,False,False
+743,How was this image taken?,MRI,MRI,True,open,True,0.5,5,False,True
+746,Do the organs in the image exist in the abdomen?,No,No,True,closed,True,1.0,1,True,False
+747,Where is the brain tumor?,Upper Right Lobe,Left hemisphere,False,open,True,0.1,10,False,True
+756,Is this a study of the head?,Yes,Yes,True,closed,False,1.0,1,False,False
+758,How much damage will be caused to the body taking such an image?,None,None,True,open,True,0.3,8,False,True
+764,Does the picture contain brian?,Yes,yes,True,closed,True,1.0,1,True,False
+765,What diseases are included in the picture?,Brain Edema,Stroke,False,open,True,0.5,6,False,True
+775,How many kinds of abnormalities are there in this image?,2,2,True,open,True,0.4,5,False,True
+776,How much damage will be caused to the body taking such an image?,None,Little,False,open,True,0.2,9,False,True
+777,Is this a CT scan?,No,Yes,False,closed,True,0.8,2,True,False
+778,What is the mr weighting in this image?,T1,T1,True,open,True,0.2,8,False,True
+781,Where are the abnormalities in this image?,Left Lobe,Left hemisphere,False,open,True,0.2,9,False,True
+788,In what plane is this image scanned?,Transverse Plane,axial,False,open,True,1.0,1,True,False
+799,Is this a study of the abdomen?,No,no,True,closed,True,1.0,1,True,False
+810,What is the color of brain enhancing tumor in this image?,White,White,True,open,True,0.8,3,True,True
+817,Where is the brain non-enhancing tumor?,Left Lobe,Right hemisphere,False,open,True,0.1,10,False,True
+821,How much damage will be caused to the body taking such an image?,None,Minimal,False,open,True,0.4,6,False,True
+824,Is this a coronal section?,No,Yes,False,closed,True,0.7,2,True,False
+826,Where is the brain edema located?,Left Lobe,Right hemisphere,False,open,True,0.2,9,False,True
+832,What is the mr weighting in this image?,T2,T1,False,open,True,0.2,6,False,True
+833,What is the main organ in the image?,Brain,Brain,True,open,True,1.0,1,True,False
+841,Which part do the organs in this image locate from the aspect of the whole body?,Head,Brain,False,open,True,0.3,6,False,True
+844,What disease is/are shown on the left of brain?,Brain Edema,Alzheimer's disease,False,open,True,0.2,9,False,True
+858,Do any of the organs in the picture belong to the respiratory system?,No,Yes,False,closed,False,0.6,2,False,False
+859,In what plane is this image scanned?,Transverse Plane,Axial,False,open,True,0.4,6,False,True
+864,"Which is smaller in this image,liver or lung?",Lung,liver,False,open,True,0.9,2,True,False
+865,How many lungs have existed in this image?,2,2,True,open,False,0.9,2,False,False
+866,What is the effect of the organ on the upper left of this image?,"Biotransformation, detoxification",Kidney,False,open,True,0.6,5,True,True
+867,Which organs/organ in the picture belong to the respiratory system?,Lung,Lungs,False,open,False,0.4,5,False,True
+875,What is the function of the organs appearing in pairs in the picture?,Breathe,The organs appearing in pairs are the kidneys.,False,open,False,0.2,8,False,True
+877,Which organs/organ in the picture belong to the urinary system?,Kidney,Kidney,True,open,True,0.5,3,False,True
+880,What organ is the gray part on the right of the image?,Small Bowel,Kidney,False,open,True,0.6,4,True,True
+882,Does the picture contain brain stem?,No,yes,False,closed,True,1.0,1,True,False
+890,Does the rectum appear in this picture?,No,no,True,closed,False,0.6,2,False,False
+897,Which organs/organ is part of the nervous system in this image?,Spinal cord,Spinal cord,True,open,True,0.7,3,True,True
+904,What color does the duodenum show in the picture?,Gray,White,False,open,False,0.4,7,False,True
+907,What is the shape of spleen in the picture?,Oval,Round,False,open,False,0.7,4,False,True
+918,How many kidneys have existed in this image?,0,2,False,open,False,0.6,4,False,True
+919,What is the shape of spinal cord in this image?,Circular,Cylindrical,False,open,False,0.5,6,False,True
+924,In what plane is this image scanned?,Transverse Plane,Axial,False,open,True,0.4,6,False,True
+928,Does the stomach appear in the image?,No,yes,False,closed,True,0.5,2,False,False
+929,What color is the spleen in this image?,Gray,white,False,open,True,0.6,4,True,True
+931,How many existing heart in this image?,1,1,True,open,False,1.0,1,False,False
+936,What is the mr weighting in this image?,T2,T2,True,open,True,0.3,5,False,True
+938,What is the largest organ in the picture?,Brain,Brain,True,open,True,0.9,2,True,False
+939,Does the picture contain brian?,Yes,yes,True,closed,True,1.0,1,True,False
+940,What diseases are included in the picture?,"Brain Tumor, Brain Edema",Stroke,False,open,True,0.3,7,False,True
+946,Does the picture contain heart?,Yes,no,False,closed,False,0.7,2,False,False
+947,Does the picture contain stomach?,No,yes,False,closed,True,0.8,2,True,False
+956,Does the picture contain spinal cord?,Yes,no,False,closed,False,0.9,2,False,False
+958,What color is the lung in this image?,Black,white,False,open,False,0.7,3,False,True
+968,Does the picture contain bladder?,Yes,yes,True,closed,True,0.8,2,True,False
+973,Which organs/organ in the picture belong to the digestive system?,Rectum,colon,False,open,True,0.4,6,False,True
+976,Is this a coronal section?,No,Yes,False,closed,True,0.7,2,True,False
+985,Does the picture contain the organ which has the effect of excreting feces?,Yes,yes,True,closed,False,1.0,1,False,False
+994,Does the rectum exist in this picture?,No,yes,False,closed,True,0.8,2,True,False
+995,"Which is bigger in this image, small bowel or colon?",Small Bowel,colon,False,open,False,1.0,1,False,False
+996,What is the function of the organ on the bottom of this image?,"Digest food, absorb water, excrete body waste",bladder,False,open,True,0.3,7,False,True
+1000,"Which is smaller in this image, colon or small bowel?",Colon,colon,True,open,True,0.5,2,False,False
+1010,Are there organs in the picture that can promote blood flow?,No,yes,False,closed,False,1.0,1,False,False
+1022,What is the main organ in the image?,Brain,Brain,True,open,True,1.0,1,True,False
+1025,What diseases are included in the picture?,None,None,True,open,False,0.2,9,False,True
+1029,What is the main organ in the image?,Lung,Lungs,False,open,True,0.3,6,False,True
+1034,What diseases are included in the picture?,None,Pneumonia,False,open,True,0.4,7,False,True
+1035,Is the lung healthy?,Yes,No,False,closed,True,0.8,2,True,False
+1036,"Which is the biggest in this image,lung,liver or heart?",Lung,lung,True,open,True,0.8,3,True,True
+1039,What is the main organ in the image?,Liver,Heart,False,open,False,0.8,3,False,True
+1040,What is the largest organ in the picture?,Liver,Heart,False,open,False,0.7,2,False,False
+1043,Does the picture contain heart?,No,yes,False,closed,True,0.8,2,True,False
+1052,Does the picture contain heart?,Yes,no,False,closed,False,1.0,1,False,False
+1059,Does the picture contain lung?,No,No,True,closed,False,0.9,2,False,False
